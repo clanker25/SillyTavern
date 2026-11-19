@@ -1,0 +1,25 @@
+{
+    "compilerOptions": {
+        "module": "ESNext",
+        "target": "ES2023",
+        "moduleResolution": "Bundler",
+        "strictNullChecks": false,
+        "strictFunctionTypes": true,
+        "checkJs": true,
+        "allowUmdGlobalAccess": true,
+        "allowSyntheticDefaultImports": false,
+        "resolveJsonModule": true,
+        "strictBindCallApply": true
+    },
+    "exclude": [
+        "**/node_modules/**",
+        "**/dist/**",
+        "**/.git/**",
+        "public/**",
+        "backups/**",
+        "data/**",
+        "cache/**",
+        "src/tokenizers/**",
+        "docker/**"
+    ]
+}
